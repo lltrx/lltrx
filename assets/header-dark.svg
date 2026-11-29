@@ -480,12 +480,14 @@
 <polygon points="776.8,193.7 779.6,192.1 779.6,189.1 776.8,190.7" fill="#ffd27a" opacity="0.92" class="f" style="animation-delay:0.85s"/>
 </g>
 <g class="t" style="animation-delay:2.04s">
-<polygon points="786.3,300.6 799.1,308.0 799.1,276.4 786.3,269.0" fill="#285795"/>
-<polygon points="799.1,308.0 811.9,300.6 811.9,269.0 799.1,276.4" fill="#14376b"/>
-<polygon points="799.1,261.6 811.9,269.0 799.1,276.4 786.3,269.0" fill="#5f8abf" stroke="#afc4df" stroke-opacity="0.35" stroke-width="0.6"/>
+<polygon points="786.3,300.6 799.1,308.0 799.1,274.5 786.3,267.1" fill="#295897"/>
+<polygon points="799.1,308.0 811.9,300.6 811.9,267.1 799.1,274.5" fill="#15386d"/>
+<polygon points="799.1,259.7 811.9,267.1 799.1,274.5 786.3,267.1" fill="#628dc1" stroke="#b0c6e0" stroke-opacity="0.35" stroke-width="0.6"/>
 <polygon points="789.2,289.7 792.0,291.3 792.0,288.3 789.2,286.7" fill="#ffd27a" opacity="0.92"/>
 <polygon points="806.5,291.2 809.4,289.6 809.4,286.6 806.5,288.2" fill="#ffd27a" opacity="0.92"/>
 <polygon points="793.8,285.9 796.6,287.5 796.6,284.5 793.8,282.9" fill="#ffd27a" opacity="0.92"/>
+<polygon points="789.2,276.7 792.0,278.3 792.0,275.3 789.2,273.7" fill="#ffd27a" opacity="0.92"/>
+<polygon points="801.9,280.8 804.8,279.2 804.8,276.2 801.9,277.8" fill="#ffd27a" opacity="0.92"/>
 </g>
 <g class="late" style="animation-delay:2.97s">
 <line x1="769.3962264150944" y1="182.6" x2="769.3962264150944" y2="171.6" stroke="#9198a1" stroke-width="1"/>
