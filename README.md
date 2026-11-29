@@ -55,8 +55,11 @@ Signed and notarized by Apple · [See it in action](https://github.com/lltrx/she
 **Backend** · Node.js, Express, .NET, Django, Spring Boot, Python<br>
 <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,django,spring,python" height="36" alt="Node.js, Express, .NET, Django, Spring Boot, Python">
 
-**Data, cloud & tools** · MongoDB, Firebase, Google Cloud, Git, VS Code, Xcode, Figma<br>
-<img src="https://skillicons.dev/icons?i=mongodb,firebase,gcp,git,vscode,figma" height="36" alt="MongoDB, Firebase, Google Cloud, Git, VS Code, Figma">
+**Cloud & DevOps** · Google Cloud, AWS, Azure, Terraform, Docker<br>
+<img src="https://skillicons.dev/icons?i=gcp,aws,azure,terraform,docker" height="36" alt="Google Cloud, AWS, Azure, Terraform, Docker">
+
+**Data & tools** · MongoDB, Firebase, VS Code, Xcode<br>
+<img src="https://skillicons.dev/icons?i=mongodb,firebase,vscode" height="36" alt="MongoDB, Firebase, VS Code">
 
 ## GitHub activity
 
